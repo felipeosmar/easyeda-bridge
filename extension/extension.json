@@ -1,0 +1,100 @@
+{
+	"name": "easyeda-bridge",
+	"uuid": "75824c8d0b784fb08ae64185e84f4c91",
+	"displayName": "EasyEDA Bridge",
+	"description": "HTTP/WebSocket bridge for external EasyEDA Pro automation",
+	"version": "0.1.0",
+	"publisher": "felipeosmar",
+	"engines": {
+		"eda": "^2.2.0"
+	},
+	"license": "Apache-2.0",
+	"repository": {
+		"type": "extension-store",
+		"url": ""
+	},
+	"categories": "Other",
+	"keywords": [
+		"bridge",
+		"automation"
+	],
+	"images": {
+		"logo": "./images/logo.png"
+	},
+	"homepage": "",
+	"bugs": "",
+	"activationEvents": {},
+	"entry": "./dist/index",
+	"dependentExtensions": {},
+	"headerMenus": {
+		"home": [
+			{
+				"id": "Bridge",
+				"title": "Bridge",
+				"menuItems": [
+					{
+						"id": "StartServer",
+						"title": "Start Server",
+						"registerFn": "startServer"
+					},
+					{
+						"id": "StopServer",
+						"title": "Stop Server",
+						"registerFn": "stopServer"
+					},
+					{
+						"id": "Status",
+						"title": "Status",
+						"registerFn": "showStatus"
+					}
+				]
+			}
+		],
+		"sch": [
+			{
+				"id": "Bridge",
+				"title": "Bridge",
+				"menuItems": [
+					{
+						"id": "StartServer",
+						"title": "Start Server",
+						"registerFn": "startServer"
+					},
+					{
+						"id": "StopServer",
+						"title": "Stop Server",
+						"registerFn": "stopServer"
+					},
+					{
+						"id": "Status",
+						"title": "Status",
+						"registerFn": "showStatus"
+					}
+				]
+			}
+		],
+		"pcb": [
+			{
+				"id": "Bridge",
+				"title": "Bridge",
+				"menuItems": [
+					{
+						"id": "StartServer",
+						"title": "Start Server",
+						"registerFn": "startServer"
+					},
+					{
+						"id": "StopServer",
+						"title": "Stop Server",
+						"registerFn": "stopServer"
+					},
+					{
+						"id": "Status",
+						"title": "Status",
+						"registerFn": "showStatus"
+					}
+				]
+			}
+		]
+	}
+}
